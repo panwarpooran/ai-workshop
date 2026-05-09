@@ -1,0 +1,177 @@
+[
+  {
+    "id": "m001",
+    "conversationId": "c003",
+    "senderId": "p001",
+    "text": "hey",
+    "sentAt": "2026-04-24T12:00:00Z"
+  },
+  {
+    "id": "m002",
+    "conversationId": "c003",
+    "senderId": "me",
+    "text": "hi, how are you?",
+    "sentAt": "2026-04-24T12:10:00Z"
+  },
+  {
+    "id": "m003",
+    "conversationId": "c003",
+    "senderId": "p001",
+    "text": "good, u?",
+    "sentAt": "2026-04-24T12:15:00Z"
+  },
+  {
+    "id": "m004",
+    "conversationId": "c003",
+    "senderId": "me",
+    "text": "not bad",
+    "sentAt": "2026-04-24T12:20:00Z"
+  },
+  {
+    "id": "m005",
+    "conversationId": "c003",
+    "senderId": "p001",
+    "text": "Hey salut :)",
+    "sentAt": "2026-04-24T12:30:00Z"
+  },
+  {
+    "id": "m010",
+    "conversationId": "c004",
+    "senderId": "p014",
+    "text": "hey",
+    "sentAt": "2026-04-24T11:30:00Z"
+  },
+  {
+    "id": "m011",
+    "conversationId": "c004",
+    "senderId": "me",
+    "text": "hey",
+    "sentAt": "2026-04-24T11:35:00Z"
+  },
+  {
+    "id": "m012",
+    "conversationId": "c004",
+    "senderId": "p014",
+    "text": "Hey 👋 what's up?",
+    "sentAt": "2026-04-24T11:40:00Z"
+  },
+  {
+    "id": "m020",
+    "conversationId": "c005",
+    "senderId": "p007",
+    "text": "hi",
+    "sentAt": "2026-04-24T11:00:00Z"
+  },
+  {
+    "id": "m021",
+    "conversationId": "c005",
+    "senderId": "p007",
+    "text": "saw your profile",
+    "sentAt": "2026-04-24T11:05:00Z"
+  },
+  {
+    "id": "m022",
+    "conversationId": "c005",
+    "senderId": "me",
+    "text": "oh hey",
+    "sentAt": "2026-04-24T11:20:00Z"
+  },
+  {
+    "id": "m023",
+    "conversationId": "c005",
+    "senderId": "p007",
+    "text": "How's you day?",
+    "sentAt": "2026-04-24T11:35:00Z"
+  },
+  {
+    "id": "m030",
+    "conversationId": "c001",
+    "senderId": "p010",
+    "text": "hey you around?",
+    "sentAt": "2026-04-21T09:30:00Z"
+  },
+  {
+    "id": "m031",
+    "conversationId": "c001",
+    "senderId": "me",
+    "text": "yeah what's up",
+    "sentAt": "2026-04-21T09:45:00Z"
+  },
+  {
+    "id": "m032",
+    "conversationId": "c001",
+    "senderId": "p010",
+    "text": "how u doing",
+    "sentAt": "2026-04-21T09:55:00Z"
+  },
+  {
+    "id": "m033",
+    "conversationId": "c001",
+    "senderId": "p010",
+    "text": "im good horny asf but good",
+    "sentAt": "2026-04-21T10:00:00Z"
+  },
+  {
+    "id": "m040",
+    "conversationId": "c002",
+    "senderId": "p015",
+    "text": "where you at?",
+    "sentAt": "2026-04-22T16:20:00Z"
+  },
+  {
+    "id": "m041",
+    "conversationId": "c002",
+    "senderId": "me",
+    "text": "brooklyn",
+    "sentAt": "2026-04-22T16:25:00Z"
+  },
+  {
+    "id": "m042",
+    "conversationId": "c002",
+    "senderId": "p015",
+    "text": "Crown heights",
+    "sentAt": "2026-04-22T16:30:00Z"
+  },
+  {
+    "id": "m050",
+    "conversationId": "c006",
+    "senderId": "p013",
+    "text": "heyyy",
+    "sentAt": "2026-04-24T01:45:00Z"
+  },
+  {
+    "id": "m051",
+    "conversationId": "c006",
+    "senderId": "p013",
+    "text": "still up?",
+    "sentAt": "2026-04-24T02:10:00Z"
+  },
+  {
+    "id": "m060",
+    "conversationId": "c009",
+    "senderId": "p020",
+    "text": "hey let's grab a drink",
+    "sentAt": "2026-04-24T08:30:00Z"
+  },
+  {
+    "id": "m070",
+    "conversationId": "c010",
+    "senderId": "p026",
+    "text": "hi",
+    "sentAt": "2026-04-24T07:30:00Z"
+  },
+  {
+    "id": "m071",
+    "conversationId": "c010",
+    "senderId": "me",
+    "text": "hey",
+    "sentAt": "2026-04-24T07:40:00Z"
+  },
+  {
+    "id": "m072",
+    "conversationId": "c010",
+    "senderId": "p026",
+    "text": "pics?",
+    "sentAt": "2026-04-24T07:45:00Z"
+  }
+]

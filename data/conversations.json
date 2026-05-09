@@ -1,0 +1,122 @@
+[
+  {
+    "id": "c001",
+    "profileId": "p010",
+    "lastMessage": "im good horny asf but good",
+    "lastMessageAt": "2026-04-21T10:00:00Z",
+    "unreadCount": 2,
+    "isAList": true
+  },
+  {
+    "id": "c002",
+    "profileId": "p015",
+    "lastMessage": "Crown heights",
+    "lastMessageAt": "2026-04-22T16:30:00Z",
+    "unreadCount": 0,
+    "isAList": true
+  },
+  {
+    "id": "c003",
+    "profileId": "p001",
+    "lastMessage": "Hey salut :)",
+    "lastMessageAt": "2026-04-24T12:30:00Z",
+    "unreadCount": 1,
+    "isAList": false
+  },
+  {
+    "id": "c004",
+    "profileId": "p014",
+    "lastMessage": "Hey 👋 what's up?",
+    "lastMessageAt": "2026-04-24T11:40:00Z",
+    "unreadCount": 1,
+    "isAList": false
+  },
+  {
+    "id": "c005",
+    "profileId": "p007",
+    "lastMessage": "How's you day?",
+    "lastMessageAt": "2026-04-24T11:35:00Z",
+    "unreadCount": 3,
+    "isAList": false
+  },
+  {
+    "id": "c006",
+    "profileId": "p013",
+    "lastMessage": "still up?",
+    "lastMessageAt": "2026-04-24T02:10:00Z",
+    "unreadCount": 0,
+    "isAList": false
+  },
+  {
+    "id": "c007",
+    "profileId": "p024",
+    "lastMessage": "see you at the café",
+    "lastMessageAt": "2026-04-23T09:15:00Z",
+    "unreadCount": 0,
+    "isAList": false
+  },
+  {
+    "id": "c008",
+    "profileId": "p018",
+    "lastMessage": "lol",
+    "lastMessageAt": "2026-04-23T20:00:00Z",
+    "unreadCount": 0,
+    "isAList": false
+  },
+  {
+    "id": "c009",
+    "profileId": "p020",
+    "lastMessage": "let's grab a drink",
+    "lastMessageAt": "2026-04-24T08:30:00Z",
+    "unreadCount": 0,
+    "isAList": true
+  },
+  {
+    "id": "c010",
+    "profileId": "p026",
+    "lastMessage": "pics?",
+    "lastMessageAt": "2026-04-24T07:45:00Z",
+    "unreadCount": 1,
+    "isAList": true
+  },
+  {
+    "id": "c011",
+    "profileId": "p003",
+    "lastMessage": "wyd tonight?",
+    "lastMessageAt": "2026-04-24T06:00:00Z",
+    "unreadCount": 0,
+    "isAList": false
+  },
+  {
+    "id": "c012",
+    "profileId": "p028",
+    "lastMessage": "nice shots",
+    "lastMessageAt": "2026-04-22T18:20:00Z",
+    "unreadCount": 0,
+    "isAList": false
+  },
+  {
+    "id": "c013",
+    "profileId": "p030",
+    "lastMessage": "love the design",
+    "lastMessageAt": "2026-04-24T10:15:00Z",
+    "unreadCount": 0,
+    "isAList": false
+  },
+  {
+    "id": "c014",
+    "profileId": "p022",
+    "lastMessage": "which piece?",
+    "lastMessageAt": "2026-04-23T22:00:00Z",
+    "unreadCount": 0,
+    "isAList": false
+  },
+  {
+    "id": "c015",
+    "profileId": "p006",
+    "lastMessage": "yo",
+    "lastMessageAt": "2026-04-21T14:00:00Z",
+    "unreadCount": 0,
+    "isAList": false
+  }
+]

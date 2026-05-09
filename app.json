@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Grindr Prototype",
+    "slug": "grindr-rn-prototype",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "grindr-prototype",
+    "userInterfaceStyle": "dark",
+    "platforms": ["ios", "android", "web"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.grindr.prototype"
+    },
+    "android": {
+      "package": "com.grindr.prototype"
+    },
+    "plugins": ["expo-router", "expo-font"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
